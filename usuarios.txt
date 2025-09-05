@@ -1,0 +1,6 @@
+6 | Gabriel | 15 | informatica
+6 | Gabriel | 16 | informatica
+6 | Gabriel | 19 | informatica
+789 | Gabriel | 16 | Informatica
+789 | Gabriel | 16 | Informatica
+67 | abc | 15 | informatica
